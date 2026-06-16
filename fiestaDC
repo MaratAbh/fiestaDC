@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>LaVidaLoca — The Great Gatsby Party</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #0a0a0a;
+            color: #e5d9c5;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #111111, #1a1a1a);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.7);
+            border: 1px solid #d4af37;
+        }
+        h1, h2, h3 {
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+        h1 {
+            font-size: 2.8rem;
+            background: linear-gradient(135deg, #d4af37, #f5e56b, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+            font-family: 'Georgia', serif;
+        }
+        .subhead {
+            color: #b8a88a;
+            margin-bottom: 2rem;
+            border-left: 3px solid #d4af37;
+            padding-left: 1rem;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+        .event-card {
+            background: #141414;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid #2a2a2a;
+        }
+        .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #d4af37;
+        }
+        .price small {
+            font-size: 1rem;
+            font-weight: normal;
+        }
+        .row-2 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .info-block {
+            flex: 1;
+            background: #0d0d0d;
+            padding: 1.2rem;
+            border-radius: 1rem;
+            border: 1px solid #2a2a2a;
+        }
+        .info-block h3 {
+            margin-bottom: 0.5rem;
+            color: #d4af37;
+        }
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 2rem 0;
+        }
+        .legal-block {
+            background: #0d0d0d;
+            border-radius: 1rem;
+            padding: 1rem;
+            font-size: 0.85rem;
+            color: #b8a88a;
+            border: 1px solid #2a2a2a;
+        }
+        a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+        .btn-contact {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37, #b8962e);
+            color: #0a0a0a;
+            padding: 0.8rem 2rem;
+            border-radius: 2rem;
+            margin-top: 0.5rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            font-family: 'Georgia', serif;
+            letter-spacing: 0.1em;
+        }
+        .btn-contact:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #666;
+        }
+        .gold-border {
+            border: 1px solid #d4af37;
+        }
+        .glow-text {
+            color: #d4af37;
+            font-weight: 300;
+        }
+        .address {
+            color: #d4af37;
+            font-weight: 400;
+            font-size: 1.1rem;
+            letter-spacing: 0.05em;
+        }
+        @media (max-width: 700px) {
+            .container { padding: 1.2rem; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>✨ LaVidaLoca ✨<br><span style="font-size: 1.8rem; background: none; color: #d4af37;">The Great Gatsby Night</span></h1>
+    <div class="subhead">Эпоха джаза, шик и безупречный вкус. Ночь, где каждый — звезда.</div>
+
+    <div class="event-card gold-border">
+        <h2 style="color: #d4af37; font-weight: 300;">🎷 Программа вечера</h2>
+        <p><strong>🎩 Великий Гэтсби — стиль, роскошь, джаз</strong><br>
+        📅 26 июня 2026, 23:55 — 06:00<br>
+        📍 <span class="address">ул. Марата, 1/71 (этаж 5)</span><br>
+        🥂 Шампанское, джаз, танцы и знакомства по вайбу</p>
+        <p style="margin-top: 0.8rem; color: #d4af37;">✨ Вход строго в стиле Great Gatsby: костюмы, бабочки, платья с перьями</p>
+    </div>
+
+    <div class="event-card">
+        <h2 style="color: #d4af37; font-weight: 300;">💰 Стоимость билета</h2>
+        <div class="price">1 500 ₽</div>
+        <p style="margin-top: 0.5rem;">Вход на вечеринку в стиле Великого Гэтсби с мэтчингом по вайбу</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #b8a88a;">🔥 Билеты ограничены — атмосфера требует камерности</p>
+    </div>
+
+    <div class="event-card">
+        <h2 style="color: #d4af37; font-weight: 300;">📋 Как приобрести билеты</h2>
+        <p><strong>Способ заказа и оплаты:</strong> Билеты продаются через официального Telegram-бота <strong>@fiestadc_bot</strong>. Перейдите в бота, выберите билет и оплатите его картой через Robokassa.</p>
+        <p><strong>Что вы получаете:</strong> После оплаты бот пришлёт электронный билет с уникальным кодом. На входе предъявите его — и вы в эпохе джаза.</p>
+        <p><strong>Контакты для связи:</strong><br>
+        Telegram организатора: <a href="https://t.me/AlexEnRusia" target="_blank">@AlexEnRusia</a><br>
+        Официальный канал: <a href="https://t.me/lavidalocaspb" target="_blank">@lavidalocaspb</a></p>
+    </div>
+
+    <div class="event-card">
+        <h2 style="color: #d4af37; font-weight: 300;">🔄 Возврат билетов и отказ от покупки</h2>
+        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+            <li>Вы можете отказаться от билета и запросить возврат полной стоимости <strong>не позднее чем за 48 часов до начала мероприятия</strong> (до 23:59 24 июня 2026).</li>
+            <li>Для возврата напишите организатору в Telegram <strong>@AlexEnRusia</strong> с указанием даты, суммы оплаты и кода билета.</li>
+            <li>Возврат средств осуществляется на ту же карту, с которой производилась оплата, в течение 10 рабочих дней.</li>
+            <li><strong>После истечения срока 48 часов возврат денег не производится</strong> — билет считается использованным, так как мероприятие готовит места, кейтеринг, аренду.</li>
+            <li>В случае отмены мероприятия по вине организатора — возврат полной стоимости билета в течение 14 дней.</li>
+        </ul>
+        <p><strong>Важно:</strong> Согласно законодательству РФ, возврат производится в полном размере, без вычета комиссий платёжных систем или банка.</p>
+    </div>
+
+    <div class="event-card">
+        <h2 style="color: #d4af37; font-weight: 300;">📄 Реквизиты лица, оказывающего услуги (самозанятый)</h2>
+        <p><strong>Самозанятый ФИО:</strong> Абу Хасира Марат Мунтасерович<br>
+        <strong>ИНН:</strong> 780450476329<br>
+        <strong>Город:</strong> Санкт-Петербург, РФ<br>
+        <strong>Статус:</strong> Налог на профессиональный доход (самозанятый).<br>
+        Все расчёты осуществляются в рублях РФ. Чеки предоставляются через приложение «Мой налог».</p>
+    </div>
+
+    <div class="event-card">
+        <h2 style="color: #d4af37; font-weight: 300;">🔐 Политика обработки персональных данных</h2>
+        <p>Мы уважаем вашу конфиденциальность. При покупке билетов обрабатываются следующие данные: ваше имя, контактный Telegram ID, адрес электронной почты (при наличии), данные об оплате (номер карты не сохраняется).</p>
+        <p><strong>Цели обработки:</strong> идентификация покупателя, связь по вопросам бронирования и возвратов, рассылка информации о мероприятии (только с вашего согласия).</p>
+        <p><strong>Срок хранения:</strong> данные хранятся до 1 года после мероприятия, после чего анонимизируются или удаляются.</p>
+        <p>Вы можете запросить удаление ваших данных, написав организатору @AlexEnRusia.</p>
+        <p>Нажимая «Купить билет» в боте, вы соглашаетесь с настоящей политикой.</p>
+    </div>
+
+    <div class="legal-block">
+        <p>Вся информация, представленная на этом сайте, является полной и достоверной. Организатор оставляет право вносить изменения в программу мероприятия, не меняя его общего смысла.</p>
+        <p style="margin-top: 0.5rem;">✅ Данный ресурс содержит все необходимые сведения в соответствии с требованиями Robokassa: описание услуг, цены, контакты, порядок заказа и оплаты, возврат, реквизиты самозанятого, политика ПД.</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 2rem;">
+        <a href="https://t.me/fiestadc_bot" class="btn-contact">🎟️ Купить билет в боте</a>
+        <p style="margin-top: 1rem; font-size: 0.8rem; color: #b8a88a;">* При покупке билета вы получаете электронный чек от самозанятого</p>
+    </div>
+
+    <footer>
+        <p>© 2026 LaVidaLoca — The Great Gatsby Night. Санкт-Петербург.</p>
+        <p style="color: #d4af37;">✨ Джаз, шампанское и знакомства по вайбу ✨</p>
+    </footer>
+</div>
+</body>
+</html>
